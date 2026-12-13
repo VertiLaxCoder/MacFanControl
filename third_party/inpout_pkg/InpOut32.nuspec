@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>InpOut32</id>
+    <version>1.5.0.1</version>
+    <title>InpOut32</title>
+    <authors>Logix4U &amp; Phillip Gibbons</authors>
+    <owners>Logix4U &amp; Phillip Gibbons</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectUrl>http://www.highrez.co.uk/Downloads/InpOut32/default.htm</projectUrl>
+    <description>InpOut32 is an open source windows DLL and Driver to give direct access to hardware ports.</description>
+    <summary>InpOut32 is an open source windows DLL and Driver to give direct access to hardware ports.</summary>
+    <releaseNotes>Updated the license terms to use the standard MIT License. See License.txt in the download(s).</releaseNotes>
+    <copyright>Copyright Logix4U &amp; Phillip Gibbons [Highresolution Enterprises] (for the x64 port)</copyright>
+    <tags>InpOut32, InpOut, InpOutx64</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework2.0" />
+      <group targetFramework=".NETFramework3.5" />
+      <group targetFramework=".NETFramework4.0" />
+      <group targetFramework=".NETFramework4.5" />
+    </dependencies>
+    <frameworkAssemblies>
+      <frameworkAssembly assemblyName="System" targetFramework=".NETFramework4.5" />
+    </frameworkAssemblies>
+  </metadata>
+</package>
